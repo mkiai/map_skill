@@ -1,0 +1,22 @@
+# 忽略 Python 缓存与本地出图产物
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 出图输出（npz / png / 中间 shp）不入库
+*.npz
+*.png
+study_*.shp
+study_*.dbf
+study_*.shx
+study_*.prj
+study_*.cpg
+_figa_tmp/
+_tmp_raster/
+prep_meta.json
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

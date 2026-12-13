@@ -1,0 +1,30 @@
+{
+  "study": {
+    "name": "Sichuan",
+    "name_cn": "四川省",
+    "provinces": ["四川"],
+    "labels": {},
+    "groups": {},
+    "nodata_units": []
+  },
+  "paths": {
+    "work_dir": "E:/马凯/H盘/数据转移/python figure/20261210Arcgis复现/skill_out_sc",
+    "admin_shp_dir": "E:/马凯/H盘/数据转移/python figure/20261210Arcgis复现/中国标准行政区划数据GS（2024）0650号/中国标准行政区划数据GS（2024）0650号/shp格式",
+    "china_shp_dir": "E:/马凯/H盘/数据转移/qiumo/Basic data of drawing/china shp/GS(2025)5996",
+    "dem_dir": "E:/20261106DEM数据集/dem数据",
+    "clcd_tif": "E:/马凯/H盘/数据转移/python figure/20261210Arcgis复现/CLCD_v01_2020.tif",
+    "river_shp": "E:/马凯/H盘/数据转移/qiumo/Basic data of drawing/中国1-5级河流/中国1-5级河流/一级河流（线）"
+  },
+  "layout": {
+    "extent": null,
+    "res": 0.01,
+    "scalebar_km": null
+  },
+  "rivers": {
+    "mode": "auto",
+    "min_length_km": 25
+  },
+  "figures": {"a": true, "b": true, "c": true, "d": true},
+  "dpi": {"a": 300, "b": 300, "c": 300, "d": 300},
+  "titles": {"a": "", "b": "", "c": "", "d": ""}
+}

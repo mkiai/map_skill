@@ -1,0 +1,55 @@
+{
+  "study": {
+    "name": "YREB",
+    "name_cn": "长江经济带",
+    "provinces": ["云南", "贵州", "四川", "重庆", "湖北", "湖南",
+                  "江西", "安徽", "江苏", "浙江", "上海"],
+    "labels": {
+      "Sichuan": [102.7, 30.8],
+      "Yunnan": [101.5, 24.9],
+      "Guizhou": [106.6, 26.9],
+      "Chongqing": [107.9, 30.1],
+      "Hubei": [111.9, 31.3],
+      "Hunan": [111.4, 27.2],
+      "Jiangxi": [115.6, 27.6],
+      "Anhui": [117.3, 31.9],
+      "Jiangsu": [120.0, 33.3],
+      "Zhejiang": [119.9, 29.1],
+      "Shanghai": [121.4, 31.2]
+    },
+    "groups": {
+      "云南": "Upstream", "贵州": "Upstream", "四川": "Upstream", "重庆": "Upstream",
+      "湖北": "Midstream", "湖南": "Midstream", "江西": "Midstream", "安徽": "Midstream",
+      "江苏": "Downstream", "浙江": "Downstream", "上海": "Downstream"
+    },
+    "nodata_units": ["甘孜藏族自治州", "阿坝藏族羌族自治州", "迪庆藏族自治州"]
+  },
+  "paths": {
+    "work_dir": "E:/马凯/H盘/数据转移/python figure/20261210Arcgis复现/skill_out",
+    "admin_shp_dir": "E:/马凯/H盘/数据转移/python figure/20261210Arcgis复现/中国标准行政区划数据GS（2024）0650号/中国标准行政区划数据GS（2024）0650号/shp格式",
+    "china_shp_dir": "E:/马凯/H盘/数据转移/qiumo/Basic data of drawing/china shp/GS(2025)5996",
+    "dem_dir": "E:/20261106DEM数据集/dem数据",
+    "clcd_tif": "E:/马凯/H盘/数据转移/python figure/20261210Arcgis复现/CLCD_v01_2020.tif",
+    "river_shp": "E:/马凯/H盘/数据转移/qiumo/Basic data of drawing/中国1-5级河流/中国1-5级河流/一级河流（线）"
+  },
+  "layout": {
+    "extent": null,
+    "res": 0.01,
+    "scalebar_km": null
+  },
+  "rivers": {
+    "mode": "corridor",
+    "corridor": [
+      [92.90, 33.50], [95.50, 33.30], [97.30, 33.00], [98.40, 31.00],
+      [99.00, 29.20], [99.62, 26.92], [100.10, 27.22], [100.60, 27.05],
+      [101.10, 26.75], [101.72, 26.58], [102.30, 26.50], [102.92, 26.90],
+      [103.35, 27.60], [103.90, 28.60], [105.40, 28.90], [106.60, 29.60],
+      [108.40, 30.80], [110.30, 31.00], [111.30, 30.70], [112.20, 30.30],
+      [114.30, 30.60], [116.00, 29.70], [117.90, 30.90], [118.80, 32.10],
+      [120.30, 32.00], [121.80, 31.50]
+    ]
+  },
+  "figures": {"a": true, "b": true, "c": true, "d": true},
+  "dpi": {"a": 300, "b": 300, "c": 300, "d": 300},
+  "titles": {"a": "", "b": "", "c": "", "d": ""}
+}
